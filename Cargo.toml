@@ -1,0 +1,52 @@
+[package]
+name = "char-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Ricardo Juvencio Oliveira"]
+license = "MIT"
+description = "CHAR CLI - Cognitive Hyper-Adaptive Runtime CLI with evolutionary prompts and GT-Memory graph"
+
+[dependencies]
+# CLI framework
+clap = { version = "4.5", features = ["derive", "env", "color"] }
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Async runtime
+tokio = { version = "1.0", features = ["full"] }
+
+# Unique identifiers
+uuid = { version = "1.0", features = ["v4", "serde"] }
+
+# Date/Time
+chrono = { version = "0.4", features = ["serde"] }
+
+# Error handling
+thiserror = "1.0"
+anyhow = "1.0"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Terminal UI
+indicatif = "0.17"
+console = "0.15"
+colored = "2.1"
+
+# Vector operations  
+ndarray = { version = "0.16", features = ["serde"] }
+
+# Concurrency
+parking_lot = "0.12"
+
+# File system watcher (feedback implicito)
+notify = "7.0"
+
+# Directories
+dirs = "5.0"
+
+# Float ordering
+ordered-float = "4.0"
